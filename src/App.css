@@ -1,0 +1,116 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html, body {
+    margin: 0;
+    padding: 0;
+    background: white;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif;
+}
+
+#root {
+    width: 100%;
+}
+
+.ComponenteDos {
+    width: 100%;
+    padding: 0;
+    margin: 0;
+}
+
+.main-container {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+.header {
+    background: #8eb8d5;
+    padding: 50px 20px;
+    text-align: center;
+    margin: 0;
+    width: 100%;
+}
+
+.header h3 {
+    font-size: 28px;
+    font-weight: 400;
+    color: #3d4f5f;
+    margin: 0;
+}
+
+.section-container {
+    background: #7fa6c5;
+    padding: 60px 50px 100px 50px;
+    margin: 20px 20px 40px 20px;
+    width: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    align-items: center;
+    justify-content: center;
+    border-radius: 12px;
+}
+
+.section {
+    display: none;
+}
+
+.cards-container {
+    display: flex;
+    gap: 28px;
+    justify-content: space-around;
+    align-items: center;
+    width: 100%;
+    flex-wrap: nowrap;
+}
+
+.card {
+    width: 235px;
+    height: 290px;
+    background: white;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    flex-shrink: 0;
+}
+
+.card section {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 25px 15px;
+    text-align: center;
+}
+
+.card section:first-child {
+    border-bottom: 3px solid #e8e8e8;
+    background: #ffffff;
+}
+
+.card section:last-child {
+    background: #ffffff;
+}
+
+.card section h3 {
+    font-size: 15px;
+    font-weight: 500;
+    color: #2c3e50;
+    margin: 0;
+    line-height: 1.5;
+}
+
+.section-container > h3 {
+    color: #4a5f75 !important;
+    font-size: 22px;
+    font-weight: 400;
+    text-align: center;
+    margin: 0;
+}
